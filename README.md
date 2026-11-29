@@ -1,4 +1,10 @@
 \<!-- 🌸 Prishitha's GitHub Profile README -->
+<div align="center">
+  <img
+    src="https://readme-typing-svg.herokuapp.com/?font=Poppins&weight=600&size=32&duration=3000&pause=1000&color=B07AA1&center=true&vCenter=true&width=850&height=80&lines=Aspiring+Cloud+Engineer;Building+and+Learning+Every+Day;Exploring+AWS+and+Cloud+Technologies"
+    alt="Typing SVG"
+  />
+</div>
 
 \<div align="center">
 
